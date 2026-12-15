@@ -1,0 +1,1389 @@
+/* This is a generated file, edit the .stub.php file instead.
+ * Stub hash: 38377889dc7facec77b47c409e603cd0ff279cd8 */
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420ToARGB, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420ToABGR, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_J420ToARGB arginfo_I420ToARGB
+
+#define arginfo_J420ToABGR arginfo_I420ToABGR
+
+#define arginfo_H420ToARGB arginfo_I420ToARGB
+
+#define arginfo_H420ToABGR arginfo_I420ToABGR
+
+#define arginfo_U420ToARGB arginfo_I420ToARGB
+
+#define arginfo_U420ToABGR arginfo_I420ToABGR
+
+#define arginfo_I422ToARGB arginfo_I420ToARGB
+
+#define arginfo_I422ToABGR arginfo_I420ToABGR
+
+#define arginfo_J422ToARGB arginfo_I420ToARGB
+
+#define arginfo_J422ToABGR arginfo_I420ToABGR
+
+#define arginfo_H422ToARGB arginfo_I420ToARGB
+
+#define arginfo_H422ToABGR arginfo_I420ToABGR
+
+#define arginfo_U422ToARGB arginfo_I420ToARGB
+
+#define arginfo_U422ToABGR arginfo_I420ToABGR
+
+#define arginfo_I444ToARGB arginfo_I420ToARGB
+
+#define arginfo_I444ToABGR arginfo_I420ToABGR
+
+#define arginfo_J444ToARGB arginfo_I420ToARGB
+
+#define arginfo_J444ToABGR arginfo_I420ToABGR
+
+#define arginfo_H444ToARGB arginfo_I420ToARGB
+
+#define arginfo_H444ToABGR arginfo_I420ToABGR
+
+#define arginfo_U444ToARGB arginfo_I420ToARGB
+
+#define arginfo_U444ToABGR arginfo_I420ToABGR
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I444ToRGB24, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I444ToRAW, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_raw, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_raw, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I010ToARGB arginfo_I420ToARGB
+
+#define arginfo_I010ToABGR arginfo_I420ToABGR
+
+#define arginfo_H010ToARGB arginfo_I420ToARGB
+
+#define arginfo_H010ToABGR arginfo_I420ToABGR
+
+#define arginfo_U010ToARGB arginfo_I420ToARGB
+
+#define arginfo_U010ToABGR arginfo_I420ToABGR
+
+#define arginfo_I210ToARGB arginfo_I420ToARGB
+
+#define arginfo_I210ToABGR arginfo_I420ToABGR
+
+#define arginfo_H210ToARGB arginfo_I420ToARGB
+
+#define arginfo_H210ToABGR arginfo_I420ToABGR
+
+#define arginfo_U210ToARGB arginfo_I420ToARGB
+
+#define arginfo_U210ToABGR arginfo_I420ToABGR
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420AlphaToARGB, 0, 13, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_a, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_a, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, attenuate, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420AlphaToABGR, 0, 13, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_a, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_a, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, attenuate, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I422AlphaToARGB arginfo_I420AlphaToARGB
+
+#define arginfo_I422AlphaToABGR arginfo_I420AlphaToABGR
+
+#define arginfo_I444AlphaToARGB arginfo_I420AlphaToARGB
+
+#define arginfo_I444AlphaToABGR arginfo_I420AlphaToABGR
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I400ToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_J400ToARGB arginfo_I400ToARGB
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV12ToARGB, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV21ToARGB, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV12ToABGR, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV21ToABGR, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV12ToRGB24, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV21ToRGB24, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV21ToYUV24, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_yuv24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_yuv24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV12ToRAW, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_raw, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_raw, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV21ToRAW, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_raw, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_raw, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_YUY2ToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_yuy2, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_yuy2, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_UYVYToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uyvy, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uyvy, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I010ToAR30, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_H010ToAR30 arginfo_I010ToAR30
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I010ToAB30, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_ab30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_ab30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_H010ToAB30 arginfo_I010ToAB30
+
+#define arginfo_U010ToAR30 arginfo_I010ToAR30
+
+#define arginfo_U010ToAB30 arginfo_I010ToAB30
+
+#define arginfo_I210ToAR30 arginfo_I010ToAR30
+
+#define arginfo_I210ToAB30 arginfo_I010ToAB30
+
+#define arginfo_H210ToAR30 arginfo_I010ToAR30
+
+#define arginfo_H210ToAB30 arginfo_I010ToAB30
+
+#define arginfo_U210ToAR30 arginfo_I010ToAR30
+
+#define arginfo_U210ToAB30 arginfo_I010ToAB30
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_BGRAToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_bgra, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_bgra, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_ABGRToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_RGBAToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_rgba, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_rgba, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_RGB24ToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_RAWToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_raw, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_raw, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_RAWToRGBA, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_raw, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_raw, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgba, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgba, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_RGB565ToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_rgb565, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_rgb565, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_ARGB1555ToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_argb1555, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_argb1555, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_ARGB4444ToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_argb4444, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_argb4444, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_AR30ToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_AR30ToABGR, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_AR30ToAB30, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_ab30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_ab30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_AR64ToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_ar64, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_ar64, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_AB64ToARGB, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_ab64, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_ab64, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_AR64ToAB64, 0, 6, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_ar64, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_ar64, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_ab64, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_ab64, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#if defined(HAVE_LIBYUV_MJPG)
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_MJPGToARGB, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, sample, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, sample_size, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+#endif
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_Android420ToARGB, 0, 11, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_pixel_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_Android420ToABGR, 0, 11, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_pixel_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_abgr, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV12ToRGB565, 0, 8, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb565, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb565, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I422ToBGRA, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_bgra, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_bgra, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I422ToRGBA, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgba, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgba, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I420ToBGRA arginfo_I422ToBGRA
+
+#define arginfo_I420ToRGBA arginfo_I422ToRGBA
+
+#define arginfo_I420ToRGB24 arginfo_I444ToRGB24
+
+#define arginfo_I420ToRAW arginfo_I444ToRAW
+
+#define arginfo_H420ToRGB24 arginfo_I444ToRGB24
+
+#define arginfo_H420ToRAW arginfo_I444ToRAW
+
+#define arginfo_J420ToRGB24 arginfo_I444ToRGB24
+
+#define arginfo_J420ToRAW arginfo_I444ToRAW
+
+#define arginfo_I422ToRGB24 arginfo_I444ToRGB24
+
+#define arginfo_I422ToRAW arginfo_I444ToRAW
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420ToRGB565, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb565, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb565, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_J420ToRGB565 arginfo_I420ToRGB565
+
+#define arginfo_H420ToRGB565 arginfo_I420ToRGB565
+
+#define arginfo_I422ToRGB565 arginfo_I420ToRGB565
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420ToRGB565Dither, 0, 11, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb565, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb565, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dither4x4, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420ToARGB1555, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb1555, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb1555, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420ToARGB4444, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb4444, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb4444, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I420ToAR30 arginfo_I010ToAR30
+
+#define arginfo_I420ToAB30 arginfo_I010ToAB30
+
+#define arginfo_H420ToAR30 arginfo_I010ToAR30
+
+#define arginfo_H420ToAB30 arginfo_I010ToAB30
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420ToARGBMatrix, 0, 11, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I422ToARGBMatrix arginfo_I420ToARGBMatrix
+
+#define arginfo_I444ToARGBMatrix arginfo_I420ToARGBMatrix
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I444ToRGB24Matrix, 0, 11, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb24, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I010ToAR30Matrix, 0, 11, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_ar30, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I210ToAR30Matrix arginfo_I010ToAR30Matrix
+
+#define arginfo_I410ToAR30Matrix arginfo_I010ToAR30Matrix
+
+#define arginfo_I010ToARGBMatrix arginfo_I420ToARGBMatrix
+
+#define arginfo_I012ToAR30Matrix arginfo_I010ToAR30Matrix
+
+#define arginfo_I012ToARGBMatrix arginfo_I420ToARGBMatrix
+
+#define arginfo_I210ToARGBMatrix arginfo_I420ToARGBMatrix
+
+#define arginfo_I410ToARGBMatrix arginfo_I420ToARGBMatrix
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_P010ToARGBMatrix, 0, 9, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_P210ToARGBMatrix arginfo_P010ToARGBMatrix
+
+#if LIBYUV_VERSION >= 1993
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_P410ToARGBMatrix, 0, 9, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+#endif
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_P010ToAR30Matrix, 0, 9, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_ar30, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_P210ToAR30Matrix arginfo_P010ToAR30Matrix
+
+#if LIBYUV_VERSION >= 1993
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_P410ToAR30Matrix, 0, 9, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_ar30, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+#endif
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420AlphaToARGBMatrix, 0, 14, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_a, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_a, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, attenuate, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I422AlphaToARGBMatrix arginfo_I420AlphaToARGBMatrix
+
+#define arginfo_I444AlphaToARGBMatrix arginfo_I420AlphaToARGBMatrix
+
+#define arginfo_I010AlphaToARGBMatrix arginfo_I420AlphaToARGBMatrix
+
+#define arginfo_I210AlphaToARGBMatrix arginfo_I420AlphaToARGBMatrix
+
+#define arginfo_I410AlphaToARGBMatrix arginfo_I420AlphaToARGBMatrix
+
+#define arginfo_NV12ToARGBMatrix arginfo_P010ToARGBMatrix
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV21ToARGBMatrix, 0, 9, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV12ToRGB565Matrix, 0, 9, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb565, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb565, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV12ToRGB24Matrix, 0, 9, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb24, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_NV21ToRGB24Matrix, 0, 9, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_vu, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb24, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_YUY2ToARGBMatrix, 0, 7, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_yuy2, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_yuy2, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_UYVYToARGBMatrix, 0, 7, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uyvy, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uyvy, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_Android420ToARGBMatrix, 0, 12, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_pixel_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I422ToRGBAMatrix, 0, 11, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgba, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgba, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I420ToRGBAMatrix arginfo_I422ToRGBAMatrix
+
+#define arginfo_I420ToRGB24Matrix arginfo_I444ToRGB24Matrix
+
+#define arginfo_I422ToRGB24Matrix arginfo_I444ToRGB24Matrix
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420ToRGB565Matrix, 0, 11, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb565, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb565, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I422ToRGB565Matrix arginfo_I420ToRGB565Matrix
+
+#define arginfo_I420ToAR30Matrix arginfo_I010ToAR30Matrix
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I400ToARGBMatrix, 0, 7, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420ToARGBMatrixFilter, 0, 12, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, filter, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I422ToARGBMatrixFilter arginfo_I420ToARGBMatrixFilter
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I422ToRGB24MatrixFilter, 0, 12, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_rgb24, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_rgb24, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, filter, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I420ToRGB24MatrixFilter arginfo_I422ToRGB24MatrixFilter
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I010ToAR30MatrixFilter, 0, 12, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_ar30, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, filter, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I210ToAR30MatrixFilter arginfo_I010ToAR30MatrixFilter
+
+#define arginfo_I010ToARGBMatrixFilter arginfo_I420ToARGBMatrixFilter
+
+#define arginfo_I210ToARGBMatrixFilter arginfo_I420ToARGBMatrixFilter
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_I420AlphaToARGBMatrixFilter, 0, 15, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_u, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_v, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_a, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_a, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, attenuate, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, filter, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_I422AlphaToARGBMatrixFilter arginfo_I420AlphaToARGBMatrixFilter
+
+#define arginfo_I010AlphaToARGBMatrixFilter arginfo_I420AlphaToARGBMatrixFilter
+
+#define arginfo_I210AlphaToARGBMatrixFilter arginfo_I420AlphaToARGBMatrixFilter
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_P010ToARGBMatrixFilter, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, filter, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_P210ToARGBMatrixFilter arginfo_P010ToARGBMatrixFilter
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_P010ToAR30MatrixFilter, 0, 10, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_stride_uv, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_ar30, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_ar30, IS_LONG, 0)
+	ZEND_ARG_OBJ_INFO(0, yuvconstants, YuvConstants, 0)
+	ZEND_ARG_TYPE_INFO(0, width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, filter, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+#define arginfo_P210ToAR30MatrixFilter arginfo_P010ToAR30MatrixFilter
+
+ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_ConvertToARGB, 0, 12, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, sample, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, sample_size, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, dst_stride_argb, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, crop_x, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, crop_y, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, src_height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, crop_width, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, crop_height, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, rotation, IS_LONG, 0)
+	ZEND_ARG_TYPE_INFO(0, fourcc, IS_LONG, 0)
+ZEND_END_ARG_INFO()
+
+ZEND_FUNCTION(I420ToARGB);
+ZEND_FUNCTION(I420ToABGR);
+ZEND_FUNCTION(J420ToARGB);
+ZEND_FUNCTION(J420ToABGR);
+ZEND_FUNCTION(H420ToARGB);
+ZEND_FUNCTION(H420ToABGR);
+ZEND_FUNCTION(U420ToARGB);
+ZEND_FUNCTION(U420ToABGR);
+ZEND_FUNCTION(I422ToARGB);
+ZEND_FUNCTION(I422ToABGR);
+ZEND_FUNCTION(J422ToARGB);
+ZEND_FUNCTION(J422ToABGR);
+ZEND_FUNCTION(H422ToARGB);
+ZEND_FUNCTION(H422ToABGR);
+ZEND_FUNCTION(U422ToARGB);
+ZEND_FUNCTION(U422ToABGR);
+ZEND_FUNCTION(I444ToARGB);
+ZEND_FUNCTION(I444ToABGR);
+ZEND_FUNCTION(J444ToARGB);
+ZEND_FUNCTION(J444ToABGR);
+ZEND_FUNCTION(H444ToARGB);
+ZEND_FUNCTION(H444ToABGR);
+ZEND_FUNCTION(U444ToARGB);
+ZEND_FUNCTION(U444ToABGR);
+ZEND_FUNCTION(I444ToRGB24);
+ZEND_FUNCTION(I444ToRAW);
+ZEND_FUNCTION(I010ToARGB);
+ZEND_FUNCTION(I010ToABGR);
+ZEND_FUNCTION(H010ToARGB);
+ZEND_FUNCTION(H010ToABGR);
+ZEND_FUNCTION(U010ToARGB);
+ZEND_FUNCTION(U010ToABGR);
+ZEND_FUNCTION(I210ToARGB);
+ZEND_FUNCTION(I210ToABGR);
+ZEND_FUNCTION(H210ToARGB);
+ZEND_FUNCTION(H210ToABGR);
+ZEND_FUNCTION(U210ToARGB);
+ZEND_FUNCTION(U210ToABGR);
+ZEND_FUNCTION(I420AlphaToARGB);
+ZEND_FUNCTION(I420AlphaToABGR);
+ZEND_FUNCTION(I422AlphaToARGB);
+ZEND_FUNCTION(I422AlphaToABGR);
+ZEND_FUNCTION(I444AlphaToARGB);
+ZEND_FUNCTION(I444AlphaToABGR);
+ZEND_FUNCTION(I400ToARGB);
+ZEND_FUNCTION(J400ToARGB);
+ZEND_FUNCTION(NV12ToARGB);
+ZEND_FUNCTION(NV21ToARGB);
+ZEND_FUNCTION(NV12ToABGR);
+ZEND_FUNCTION(NV21ToABGR);
+ZEND_FUNCTION(NV12ToRGB24);
+ZEND_FUNCTION(NV21ToRGB24);
+ZEND_FUNCTION(NV21ToYUV24);
+ZEND_FUNCTION(NV12ToRAW);
+ZEND_FUNCTION(NV21ToRAW);
+ZEND_FUNCTION(YUY2ToARGB);
+ZEND_FUNCTION(UYVYToARGB);
+ZEND_FUNCTION(I010ToAR30);
+ZEND_FUNCTION(H010ToAR30);
+ZEND_FUNCTION(I010ToAB30);
+ZEND_FUNCTION(H010ToAB30);
+ZEND_FUNCTION(U010ToAR30);
+ZEND_FUNCTION(U010ToAB30);
+ZEND_FUNCTION(I210ToAR30);
+ZEND_FUNCTION(I210ToAB30);
+ZEND_FUNCTION(H210ToAR30);
+ZEND_FUNCTION(H210ToAB30);
+ZEND_FUNCTION(U210ToAR30);
+ZEND_FUNCTION(U210ToAB30);
+ZEND_FUNCTION(BGRAToARGB);
+ZEND_FUNCTION(ABGRToARGB);
+ZEND_FUNCTION(RGBAToARGB);
+ZEND_FUNCTION(RGB24ToARGB);
+ZEND_FUNCTION(RAWToARGB);
+ZEND_FUNCTION(RAWToRGBA);
+ZEND_FUNCTION(RGB565ToARGB);
+ZEND_FUNCTION(ARGB1555ToARGB);
+ZEND_FUNCTION(ARGB4444ToARGB);
+ZEND_FUNCTION(AR30ToARGB);
+ZEND_FUNCTION(AR30ToABGR);
+ZEND_FUNCTION(AR30ToAB30);
+ZEND_FUNCTION(AR64ToARGB);
+ZEND_FUNCTION(AB64ToARGB);
+ZEND_FUNCTION(AR64ToAB64);
+#if defined(HAVE_LIBYUV_MJPG)
+ZEND_FUNCTION(MJPGToARGB);
+#endif
+ZEND_FUNCTION(Android420ToARGB);
+ZEND_FUNCTION(Android420ToABGR);
+ZEND_FUNCTION(NV12ToRGB565);
+ZEND_FUNCTION(I422ToBGRA);
+ZEND_FUNCTION(I422ToRGBA);
+ZEND_FUNCTION(I420ToBGRA);
+ZEND_FUNCTION(I420ToRGBA);
+ZEND_FUNCTION(I420ToRGB24);
+ZEND_FUNCTION(I420ToRAW);
+ZEND_FUNCTION(H420ToRGB24);
+ZEND_FUNCTION(H420ToRAW);
+ZEND_FUNCTION(J420ToRGB24);
+ZEND_FUNCTION(J420ToRAW);
+ZEND_FUNCTION(I422ToRGB24);
+ZEND_FUNCTION(I422ToRAW);
+ZEND_FUNCTION(I420ToRGB565);
+ZEND_FUNCTION(J420ToRGB565);
+ZEND_FUNCTION(H420ToRGB565);
+ZEND_FUNCTION(I422ToRGB565);
+ZEND_FUNCTION(I420ToRGB565Dither);
+ZEND_FUNCTION(I420ToARGB1555);
+ZEND_FUNCTION(I420ToARGB4444);
+ZEND_FUNCTION(I420ToAR30);
+ZEND_FUNCTION(I420ToAB30);
+ZEND_FUNCTION(H420ToAR30);
+ZEND_FUNCTION(H420ToAB30);
+ZEND_FUNCTION(I420ToARGBMatrix);
+ZEND_FUNCTION(I422ToARGBMatrix);
+ZEND_FUNCTION(I444ToARGBMatrix);
+ZEND_FUNCTION(I444ToRGB24Matrix);
+ZEND_FUNCTION(I010ToAR30Matrix);
+ZEND_FUNCTION(I210ToAR30Matrix);
+ZEND_FUNCTION(I410ToAR30Matrix);
+ZEND_FUNCTION(I010ToARGBMatrix);
+ZEND_FUNCTION(I012ToAR30Matrix);
+ZEND_FUNCTION(I012ToARGBMatrix);
+ZEND_FUNCTION(I210ToARGBMatrix);
+ZEND_FUNCTION(I410ToARGBMatrix);
+ZEND_FUNCTION(P010ToARGBMatrix);
+ZEND_FUNCTION(P210ToARGBMatrix);
+#if LIBYUV_VERSION >= 1993
+ZEND_FUNCTION(P410ToARGBMatrix);
+#endif
+ZEND_FUNCTION(P010ToAR30Matrix);
+ZEND_FUNCTION(P210ToAR30Matrix);
+#if LIBYUV_VERSION >= 1993
+ZEND_FUNCTION(P410ToAR30Matrix);
+#endif
+ZEND_FUNCTION(I420AlphaToARGBMatrix);
+ZEND_FUNCTION(I422AlphaToARGBMatrix);
+ZEND_FUNCTION(I444AlphaToARGBMatrix);
+ZEND_FUNCTION(I010AlphaToARGBMatrix);
+ZEND_FUNCTION(I210AlphaToARGBMatrix);
+ZEND_FUNCTION(I410AlphaToARGBMatrix);
+ZEND_FUNCTION(NV12ToARGBMatrix);
+ZEND_FUNCTION(NV21ToARGBMatrix);
+ZEND_FUNCTION(NV12ToRGB565Matrix);
+ZEND_FUNCTION(NV12ToRGB24Matrix);
+ZEND_FUNCTION(NV21ToRGB24Matrix);
+ZEND_FUNCTION(YUY2ToARGBMatrix);
+ZEND_FUNCTION(UYVYToARGBMatrix);
+ZEND_FUNCTION(Android420ToARGBMatrix);
+ZEND_FUNCTION(I422ToRGBAMatrix);
+ZEND_FUNCTION(I420ToRGBAMatrix);
+ZEND_FUNCTION(I420ToRGB24Matrix);
+ZEND_FUNCTION(I422ToRGB24Matrix);
+ZEND_FUNCTION(I420ToRGB565Matrix);
+ZEND_FUNCTION(I422ToRGB565Matrix);
+ZEND_FUNCTION(I420ToAR30Matrix);
+ZEND_FUNCTION(I400ToARGBMatrix);
+ZEND_FUNCTION(I420ToARGBMatrixFilter);
+ZEND_FUNCTION(I422ToARGBMatrixFilter);
+ZEND_FUNCTION(I422ToRGB24MatrixFilter);
+ZEND_FUNCTION(I420ToRGB24MatrixFilter);
+ZEND_FUNCTION(I010ToAR30MatrixFilter);
+ZEND_FUNCTION(I210ToAR30MatrixFilter);
+ZEND_FUNCTION(I010ToARGBMatrixFilter);
+ZEND_FUNCTION(I210ToARGBMatrixFilter);
+ZEND_FUNCTION(I420AlphaToARGBMatrixFilter);
+ZEND_FUNCTION(I422AlphaToARGBMatrixFilter);
+ZEND_FUNCTION(I010AlphaToARGBMatrixFilter);
+ZEND_FUNCTION(I210AlphaToARGBMatrixFilter);
+ZEND_FUNCTION(P010ToARGBMatrixFilter);
+ZEND_FUNCTION(P210ToARGBMatrixFilter);
+ZEND_FUNCTION(P010ToAR30MatrixFilter);
+ZEND_FUNCTION(P210ToAR30MatrixFilter);
+ZEND_FUNCTION(ConvertToARGB);
+
+static const zend_function_entry ext_functions[] = {
+	ZEND_FE(I420ToARGB, arginfo_I420ToARGB)
+	ZEND_FE(I420ToABGR, arginfo_I420ToABGR)
+	ZEND_FE(J420ToARGB, arginfo_J420ToARGB)
+	ZEND_FE(J420ToABGR, arginfo_J420ToABGR)
+	ZEND_FE(H420ToARGB, arginfo_H420ToARGB)
+	ZEND_FE(H420ToABGR, arginfo_H420ToABGR)
+	ZEND_FE(U420ToARGB, arginfo_U420ToARGB)
+	ZEND_FE(U420ToABGR, arginfo_U420ToABGR)
+	ZEND_FE(I422ToARGB, arginfo_I422ToARGB)
+	ZEND_FE(I422ToABGR, arginfo_I422ToABGR)
+	ZEND_FE(J422ToARGB, arginfo_J422ToARGB)
+	ZEND_FE(J422ToABGR, arginfo_J422ToABGR)
+	ZEND_FE(H422ToARGB, arginfo_H422ToARGB)
+	ZEND_FE(H422ToABGR, arginfo_H422ToABGR)
+	ZEND_FE(U422ToARGB, arginfo_U422ToARGB)
+	ZEND_FE(U422ToABGR, arginfo_U422ToABGR)
+	ZEND_FE(I444ToARGB, arginfo_I444ToARGB)
+	ZEND_FE(I444ToABGR, arginfo_I444ToABGR)
+	ZEND_FE(J444ToARGB, arginfo_J444ToARGB)
+	ZEND_FE(J444ToABGR, arginfo_J444ToABGR)
+	ZEND_FE(H444ToARGB, arginfo_H444ToARGB)
+	ZEND_FE(H444ToABGR, arginfo_H444ToABGR)
+	ZEND_FE(U444ToARGB, arginfo_U444ToARGB)
+	ZEND_FE(U444ToABGR, arginfo_U444ToABGR)
+	ZEND_FE(I444ToRGB24, arginfo_I444ToRGB24)
+	ZEND_FE(I444ToRAW, arginfo_I444ToRAW)
+	ZEND_FE(I010ToARGB, arginfo_I010ToARGB)
+	ZEND_FE(I010ToABGR, arginfo_I010ToABGR)
+	ZEND_FE(H010ToARGB, arginfo_H010ToARGB)
+	ZEND_FE(H010ToABGR, arginfo_H010ToABGR)
+	ZEND_FE(U010ToARGB, arginfo_U010ToARGB)
+	ZEND_FE(U010ToABGR, arginfo_U010ToABGR)
+	ZEND_FE(I210ToARGB, arginfo_I210ToARGB)
+	ZEND_FE(I210ToABGR, arginfo_I210ToABGR)
+	ZEND_FE(H210ToARGB, arginfo_H210ToARGB)
+	ZEND_FE(H210ToABGR, arginfo_H210ToABGR)
+	ZEND_FE(U210ToARGB, arginfo_U210ToARGB)
+	ZEND_FE(U210ToABGR, arginfo_U210ToABGR)
+	ZEND_FE(I420AlphaToARGB, arginfo_I420AlphaToARGB)
+	ZEND_FE(I420AlphaToABGR, arginfo_I420AlphaToABGR)
+	ZEND_FE(I422AlphaToARGB, arginfo_I422AlphaToARGB)
+	ZEND_FE(I422AlphaToABGR, arginfo_I422AlphaToABGR)
+	ZEND_FE(I444AlphaToARGB, arginfo_I444AlphaToARGB)
+	ZEND_FE(I444AlphaToABGR, arginfo_I444AlphaToABGR)
+	ZEND_FE(I400ToARGB, arginfo_I400ToARGB)
+	ZEND_FE(J400ToARGB, arginfo_J400ToARGB)
+	ZEND_FE(NV12ToARGB, arginfo_NV12ToARGB)
+	ZEND_FE(NV21ToARGB, arginfo_NV21ToARGB)
+	ZEND_FE(NV12ToABGR, arginfo_NV12ToABGR)
+	ZEND_FE(NV21ToABGR, arginfo_NV21ToABGR)
+	ZEND_FE(NV12ToRGB24, arginfo_NV12ToRGB24)
+	ZEND_FE(NV21ToRGB24, arginfo_NV21ToRGB24)
+	ZEND_FE(NV21ToYUV24, arginfo_NV21ToYUV24)
+	ZEND_FE(NV12ToRAW, arginfo_NV12ToRAW)
+	ZEND_FE(NV21ToRAW, arginfo_NV21ToRAW)
+	ZEND_FE(YUY2ToARGB, arginfo_YUY2ToARGB)
+	ZEND_FE(UYVYToARGB, arginfo_UYVYToARGB)
+	ZEND_FE(I010ToAR30, arginfo_I010ToAR30)
+	ZEND_FE(H010ToAR30, arginfo_H010ToAR30)
+	ZEND_FE(I010ToAB30, arginfo_I010ToAB30)
+	ZEND_FE(H010ToAB30, arginfo_H010ToAB30)
+	ZEND_FE(U010ToAR30, arginfo_U010ToAR30)
+	ZEND_FE(U010ToAB30, arginfo_U010ToAB30)
+	ZEND_FE(I210ToAR30, arginfo_I210ToAR30)
+	ZEND_FE(I210ToAB30, arginfo_I210ToAB30)
+	ZEND_FE(H210ToAR30, arginfo_H210ToAR30)
+	ZEND_FE(H210ToAB30, arginfo_H210ToAB30)
+	ZEND_FE(U210ToAR30, arginfo_U210ToAR30)
+	ZEND_FE(U210ToAB30, arginfo_U210ToAB30)
+	ZEND_FE(BGRAToARGB, arginfo_BGRAToARGB)
+	ZEND_FE(ABGRToARGB, arginfo_ABGRToARGB)
+	ZEND_FE(RGBAToARGB, arginfo_RGBAToARGB)
+	ZEND_FE(RGB24ToARGB, arginfo_RGB24ToARGB)
+	ZEND_FE(RAWToARGB, arginfo_RAWToARGB)
+	ZEND_FE(RAWToRGBA, arginfo_RAWToRGBA)
+	ZEND_FE(RGB565ToARGB, arginfo_RGB565ToARGB)
+	ZEND_FE(ARGB1555ToARGB, arginfo_ARGB1555ToARGB)
+	ZEND_FE(ARGB4444ToARGB, arginfo_ARGB4444ToARGB)
+	ZEND_FE(AR30ToARGB, arginfo_AR30ToARGB)
+	ZEND_FE(AR30ToABGR, arginfo_AR30ToABGR)
+	ZEND_FE(AR30ToAB30, arginfo_AR30ToAB30)
+	ZEND_FE(AR64ToARGB, arginfo_AR64ToARGB)
+	ZEND_FE(AB64ToARGB, arginfo_AB64ToARGB)
+	ZEND_FE(AR64ToAB64, arginfo_AR64ToAB64)
+#if defined(HAVE_LIBYUV_MJPG)
+	ZEND_FE(MJPGToARGB, arginfo_MJPGToARGB)
+#endif
+	ZEND_FE(Android420ToARGB, arginfo_Android420ToARGB)
+	ZEND_FE(Android420ToABGR, arginfo_Android420ToABGR)
+	ZEND_FE(NV12ToRGB565, arginfo_NV12ToRGB565)
+	ZEND_FE(I422ToBGRA, arginfo_I422ToBGRA)
+	ZEND_FE(I422ToRGBA, arginfo_I422ToRGBA)
+	ZEND_FE(I420ToBGRA, arginfo_I420ToBGRA)
+	ZEND_FE(I420ToRGBA, arginfo_I420ToRGBA)
+	ZEND_FE(I420ToRGB24, arginfo_I420ToRGB24)
+	ZEND_FE(I420ToRAW, arginfo_I420ToRAW)
+	ZEND_FE(H420ToRGB24, arginfo_H420ToRGB24)
+	ZEND_FE(H420ToRAW, arginfo_H420ToRAW)
+	ZEND_FE(J420ToRGB24, arginfo_J420ToRGB24)
+	ZEND_FE(J420ToRAW, arginfo_J420ToRAW)
+	ZEND_FE(I422ToRGB24, arginfo_I422ToRGB24)
+	ZEND_FE(I422ToRAW, arginfo_I422ToRAW)
+	ZEND_FE(I420ToRGB565, arginfo_I420ToRGB565)
+	ZEND_FE(J420ToRGB565, arginfo_J420ToRGB565)
+	ZEND_FE(H420ToRGB565, arginfo_H420ToRGB565)
+	ZEND_FE(I422ToRGB565, arginfo_I422ToRGB565)
+	ZEND_FE(I420ToRGB565Dither, arginfo_I420ToRGB565Dither)
+	ZEND_FE(I420ToARGB1555, arginfo_I420ToARGB1555)
+	ZEND_FE(I420ToARGB4444, arginfo_I420ToARGB4444)
+	ZEND_FE(I420ToAR30, arginfo_I420ToAR30)
+	ZEND_FE(I420ToAB30, arginfo_I420ToAB30)
+	ZEND_FE(H420ToAR30, arginfo_H420ToAR30)
+	ZEND_FE(H420ToAB30, arginfo_H420ToAB30)
+	ZEND_FE(I420ToARGBMatrix, arginfo_I420ToARGBMatrix)
+	ZEND_FE(I422ToARGBMatrix, arginfo_I422ToARGBMatrix)
+	ZEND_FE(I444ToARGBMatrix, arginfo_I444ToARGBMatrix)
+	ZEND_FE(I444ToRGB24Matrix, arginfo_I444ToRGB24Matrix)
+	ZEND_FE(I010ToAR30Matrix, arginfo_I010ToAR30Matrix)
+	ZEND_FE(I210ToAR30Matrix, arginfo_I210ToAR30Matrix)
+	ZEND_FE(I410ToAR30Matrix, arginfo_I410ToAR30Matrix)
+	ZEND_FE(I010ToARGBMatrix, arginfo_I010ToARGBMatrix)
+	ZEND_FE(I012ToAR30Matrix, arginfo_I012ToAR30Matrix)
+	ZEND_FE(I012ToARGBMatrix, arginfo_I012ToARGBMatrix)
+	ZEND_FE(I210ToARGBMatrix, arginfo_I210ToARGBMatrix)
+	ZEND_FE(I410ToARGBMatrix, arginfo_I410ToARGBMatrix)
+	ZEND_FE(P010ToARGBMatrix, arginfo_P010ToARGBMatrix)
+	ZEND_FE(P210ToARGBMatrix, arginfo_P210ToARGBMatrix)
+#if LIBYUV_VERSION >= 1993
+	ZEND_FE(P410ToARGBMatrix, arginfo_P410ToARGBMatrix)
+#endif
+	ZEND_FE(P010ToAR30Matrix, arginfo_P010ToAR30Matrix)
+	ZEND_FE(P210ToAR30Matrix, arginfo_P210ToAR30Matrix)
+#if LIBYUV_VERSION >= 1993
+	ZEND_FE(P410ToAR30Matrix, arginfo_P410ToAR30Matrix)
+#endif
+	ZEND_FE(I420AlphaToARGBMatrix, arginfo_I420AlphaToARGBMatrix)
+	ZEND_FE(I422AlphaToARGBMatrix, arginfo_I422AlphaToARGBMatrix)
+	ZEND_FE(I444AlphaToARGBMatrix, arginfo_I444AlphaToARGBMatrix)
+	ZEND_FE(I010AlphaToARGBMatrix, arginfo_I010AlphaToARGBMatrix)
+	ZEND_FE(I210AlphaToARGBMatrix, arginfo_I210AlphaToARGBMatrix)
+	ZEND_FE(I410AlphaToARGBMatrix, arginfo_I410AlphaToARGBMatrix)
+	ZEND_FE(NV12ToARGBMatrix, arginfo_NV12ToARGBMatrix)
+	ZEND_FE(NV21ToARGBMatrix, arginfo_NV21ToARGBMatrix)
+	ZEND_FE(NV12ToRGB565Matrix, arginfo_NV12ToRGB565Matrix)
+	ZEND_FE(NV12ToRGB24Matrix, arginfo_NV12ToRGB24Matrix)
+	ZEND_FE(NV21ToRGB24Matrix, arginfo_NV21ToRGB24Matrix)
+	ZEND_FE(YUY2ToARGBMatrix, arginfo_YUY2ToARGBMatrix)
+	ZEND_FE(UYVYToARGBMatrix, arginfo_UYVYToARGBMatrix)
+	ZEND_FE(Android420ToARGBMatrix, arginfo_Android420ToARGBMatrix)
+	ZEND_FE(I422ToRGBAMatrix, arginfo_I422ToRGBAMatrix)
+	ZEND_FE(I420ToRGBAMatrix, arginfo_I420ToRGBAMatrix)
+	ZEND_FE(I420ToRGB24Matrix, arginfo_I420ToRGB24Matrix)
+	ZEND_FE(I422ToRGB24Matrix, arginfo_I422ToRGB24Matrix)
+	ZEND_FE(I420ToRGB565Matrix, arginfo_I420ToRGB565Matrix)
+	ZEND_FE(I422ToRGB565Matrix, arginfo_I422ToRGB565Matrix)
+	ZEND_FE(I420ToAR30Matrix, arginfo_I420ToAR30Matrix)
+	ZEND_FE(I400ToARGBMatrix, arginfo_I400ToARGBMatrix)
+	ZEND_FE(I420ToARGBMatrixFilter, arginfo_I420ToARGBMatrixFilter)
+	ZEND_FE(I422ToARGBMatrixFilter, arginfo_I422ToARGBMatrixFilter)
+	ZEND_FE(I422ToRGB24MatrixFilter, arginfo_I422ToRGB24MatrixFilter)
+	ZEND_FE(I420ToRGB24MatrixFilter, arginfo_I420ToRGB24MatrixFilter)
+	ZEND_FE(I010ToAR30MatrixFilter, arginfo_I010ToAR30MatrixFilter)
+	ZEND_FE(I210ToAR30MatrixFilter, arginfo_I210ToAR30MatrixFilter)
+	ZEND_FE(I010ToARGBMatrixFilter, arginfo_I010ToARGBMatrixFilter)
+	ZEND_FE(I210ToARGBMatrixFilter, arginfo_I210ToARGBMatrixFilter)
+	ZEND_FE(I420AlphaToARGBMatrixFilter, arginfo_I420AlphaToARGBMatrixFilter)
+	ZEND_FE(I422AlphaToARGBMatrixFilter, arginfo_I422AlphaToARGBMatrixFilter)
+	ZEND_FE(I010AlphaToARGBMatrixFilter, arginfo_I010AlphaToARGBMatrixFilter)
+	ZEND_FE(I210AlphaToARGBMatrixFilter, arginfo_I210AlphaToARGBMatrixFilter)
+	ZEND_FE(P010ToARGBMatrixFilter, arginfo_P010ToARGBMatrixFilter)
+	ZEND_FE(P210ToARGBMatrixFilter, arginfo_P210ToARGBMatrixFilter)
+	ZEND_FE(P010ToAR30MatrixFilter, arginfo_P010ToAR30MatrixFilter)
+	ZEND_FE(P210ToAR30MatrixFilter, arginfo_P210ToAR30MatrixFilter)
+	ZEND_FE(ConvertToARGB, arginfo_ConvertToARGB)
+	ZEND_FE_END
+};
